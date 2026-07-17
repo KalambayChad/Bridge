@@ -1,0 +1,42 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+.product-image,
+.product-placeholder {
+    height: 230px;
+}
+
+.product-image,
+.product-detail-image {
+    object-fit: cover;
+}
+
+.product-placeholder {
+    display: grid;
+    place-items: center;
+    background: #e9ecef;
+    color: #6c757d;
+}
+
+.product-detail-image {
+    min-height: 420px;
+}

@@ -1,0 +1,1 @@
+<div class="p-5 bg-white rounded shadow-sm"><h1>Espace client</h1><p class="lead mb-0">Bienvenue <?= htmlspecialchars($_SESSION['user']['prenom']) ?>.</p></div>
